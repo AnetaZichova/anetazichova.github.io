@@ -1,0 +1,128 @@
+media:
+  input: src/obrazky
+  output: /obrazky
+
+content:
+  - name: clanky
+    label: Články
+    type: collection
+    path: src/clanky
+    filename: "{primary}.md"
+    exclude: [clanky.11tydata.js]
+    view:
+      fields: [title, date, kategorie]
+      sort: date
+      order: desc
+    fields:
+      - name: title
+        label: Název článku
+        type: string
+        required: true
+      - name: date
+        label: Datum (zobrazí se i jako „Právní stav k“)
+        type: date
+        required: true
+      - name: kategorie
+        label: Kategorie
+        type: select
+        options:
+          values: [Zdravotnické právo, Pracovní právo, Duševní zdraví]
+      - name: perex
+        label: Krátký popis na hlavní stránce (1–2 věty)
+        type: text
+      - name: popis
+        label: Popis pro vyhledávače (nepovinné)
+        type: text
+      - name: upozorneni
+        label: Doplněk k upozornění na konci článku (nepovinné)
+        type: text
+      - name: body
+        label: Text článku (Markdown)
+        type: text
+
+  - name: klienti
+    label: Vybraní klienti (loga)
+    type: file
+    path: src/_data/klienti.json
+    fields:
+      - name: klienti
+        label: Klienti
+        type: object
+        list: true
+        fields:
+          - name: nazev
+            label: Název klienta
+            type: string
+          - name: logo
+            label: Logo
+            type: image
+          - name: vyska
+            label: Výška loga v pixelech (běžně 64)
+            type: number
+          - name: barevne
+            label: Ponechat logo barevné
+            type: boolean
+
+  - name: spoluprace
+    label: Spolupracuji s
+    type: file
+    path: src/_data/spoluprace.json
+    fields:
+      - name: uvod
+        label: Úvodní věta
+        type: string
+      - name: spolupracovnici
+        label: Spolupracovníci
+        type: object
+        list: true
+        fields:
+          - name: jmeno
+            label: Jméno nebo firma
+            type: string
+          - name: web
+            label: Webová adresa
+            type: string
+          - name: text
+            label: Text
+            type: text
+
+  - name: clenstvi
+    label: Členství
+    type: file
+    path: src/_data/clenstvi.json
+    fields:
+      - name: clenstvi
+        label: Organizace
+        type: object
+        list: true
+        fields:
+          - name: nazev
+            label: Název (1. pád, např. Jihočeská hospodářská komora)
+            type: string
+          - name: nazev_2pad
+            label: Název ve 2. pádě (např. Jihočeské hospodářské komory)
+            type: string
+
+  - name: zasady
+    label: Zásady zpracování osobních údajů
+    type: file
+    path: src/info/zasady-osobni-udaje.md
+    fields:
+      - name: title
+        label: Nadpis
+        type: string
+      - name: ucinnost
+        label: Účinné od
+        type: string
+      - name: popis
+        label: Popis pro vyhledávače
+        type: text
+      - name: layout
+        type: string
+        hidden: true
+      - name: permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Text
+        type: rich-text
