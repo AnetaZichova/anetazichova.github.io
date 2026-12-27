@@ -11,8 +11,11 @@ content:
     exclude: [clanky.11tydata.js]
     view:
       fields: [title, date, kategorie]
-      sort: date
-      order: desc
+      primary: title
+      sort: [title, date]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Název článku
