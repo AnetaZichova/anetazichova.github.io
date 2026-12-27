@@ -1,0 +1,11 @@
+{% include "clanek-hlava.njk" %}
+<main>
+<div class="tag">{{ kategorie }}</div>
+<h1>{{ title }}</h1>
+<div class="by">JUDr. Mgr. Aneta Zichová · {{ page.date | datum }}</div>
+<p class="stav">Právní stav k {{ page.date | datum }}</p>
+{{ content | safe }}
+<p class="pozn">Článek má informativní povahu, popisuje právní stav k datu uvedenému výše a nenahrazuje právní poradenství v konkrétní věci.{% if upozorneni %} {{ upozorneni }}{% endif %}</p>
+</main>
+<footer>JUDr. Mgr. Aneta Zichová, advokátka · ev. č. ČAK 21632 · <a href="/#kontakt">Kontakt</a></footer>
+</body></html>

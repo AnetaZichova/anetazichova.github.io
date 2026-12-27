@@ -1,0 +1,22 @@
+{
+  "klienti": [
+    {
+      "nazev": "Celltrion",
+      "logo": "/obrazky/loga/celltrion.png",
+      "vyska": 44,
+      "barevne": true
+    },
+    {
+      "nazev": "Jasná terapie",
+      "logo": "/obrazky/loga/jasna-terapie.png",
+      "vyska": 96,
+      "barevne": false
+    },
+    {
+      "nazev": "Broom Service",
+      "logo": "/obrazky/loga/broom-service.png",
+      "vyska": 64,
+      "barevne": false
+    }
+  ]
+}

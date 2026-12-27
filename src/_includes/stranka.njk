@@ -1,0 +1,8 @@
+{% include "clanek-hlava.njk" %}
+<main>
+<h1>{{ title }}</h1>
+{% if ucinnost %}<p class="stav">Účinné od {{ ucinnost }}</p>{% endif %}
+{{ content | safe }}
+</main>
+<footer>JUDr. Mgr. Aneta Zichová, advokátka · ev. č. ČAK 21632 · <a href="/#kontakt">Kontakt</a></footer>
+</body></html>

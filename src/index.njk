@@ -1,0 +1,305 @@
+---
+permalink: /index.html
+---
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aneta Zichová | advokátka – zdravotnické a pracovní právo</title>
+<meta name="description" content="JUDr. Mgr. Aneta Zichová, advokátka pro zdravotnické a pracovní právo. Právní poradenství poskytovatelům zdravotních služeb a zaměstnavatelům, psychiatrie a nedobrovolné hospitalizace. Praha.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonty/fonty.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151417);--ink:light-dark(#18171b,#ecebee);--mute:light-dark(#5d5b62,#a8a6ad);--con:light-dark(#e2e0e5,#2c2a30);--soft:light-dark(#f5f4f6,#1d1c20);--photo:light-dark(#eceaef,#24222a);--p:#5f4b8b;--pk:light-dark(#5f4b8b,#a996d8)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:500;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5.4vw,58px);letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.015em;margin-bottom:.45em}
+h3{font-size:21px;font-weight:600;line-height:1.25;margin-bottom:12px}
+p{margin:0 0 1em;max-width:68ch}
+.lead{font-size:clamp(18px,1.6vw,21px)}
+.mute{color:var(--mute)}
+.soft{background:var(--soft)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--con);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.hd{max-width:1240px;margin:0 auto;display:flex;gap:12px 28px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.logo{font-weight:600;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:17px;height:28px;flex:none}
+.logo span{font-weight:400;color:var(--mute)}
+nav{display:flex;gap:4px 20px;overflow-x:auto;font-size:15px}
+nav a{text-decoration:none;flex:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--pk);outline:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.kick{font-size:16px;color:var(--mute);margin-bottom:16px}
+.hero .lead{margin-top:22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text-decoration:none;font-weight:600;font-size:16px;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--pk);outline-offset:3px}
+.art{position:relative;aspect-ratio:4/5;max-height:640px;overflow:hidden;background:var(--photo)}
+.art img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:97%;width:auto;max-width:none}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.art{aspect-ratio:1/1}}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 28px;margin:0;padding:0;list-style:none}
+.creds li{border-top:2px solid var(--ink);padding:14px 0 6px}
+.creds b{display:block;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:4px}
+.creds span{font-size:15px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.for{font-size:16px;color:var(--mute)}
+.items{columns:2 260px;column-gap:32px;margin:0;padding:0;list-style:none}
+.items li{break-inside:avoid;border-top:1px solid var(--con);padding:11px 0 11px 22px;position:relative}
+.items li::before{content:"";position:absolute;left:0;top:calc(11px + .5em);width:11px;height:9px;background:var(--pk);clip-path:polygon(45% 0,100% 0,55% 100%,0 100%)}
+.psy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:820px){.psy{grid-template-columns:minmax(0,1fr)}}
+.psy .over{font-size:16px;color:var(--pk);font-weight:600;margin-bottom:12px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding:0;list-style:none}
+.topics li{border:1px solid var(--con);background:var(--bg);padding:6px 12px;font-size:15px}
+.about{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px);align-items:start}
+.me{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.me{max-width:420px}}
+.arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 32px}
+.arts article{border-top:1px solid var(--ink);padding:18px 0 22px}
+.tag{font-size:14px;color:var(--mute);margin-bottom:8px}
+.arts h3{font-weight:500;font-size:21px;margin-bottom:10px}
+.arts p{font-size:16px;color:var(--mute)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 28px;margin-bottom:12px}
+.team div{border-top:1px solid var(--ink);padding:14px 0 18px}
+.team b{display:block;font-weight:600;font-size:18px}
+.team span{color:var(--mute);font-size:15px}
+.team a{text-decoration:none;border-bottom:1px solid var(--con)}.team a:hover{border-bottom-color:var(--pk)}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:28px 56px;margin-top:8px}
+.logos img{width:auto;opacity:.75;filter:grayscale(1)}
+.logos img.color{filter:none;opacity:1}
+@media(prefers-color-scheme:dark){.logos img{filter:grayscale(1) invert(1)}.logos img.color{filter:invert(1) hue-rotate(180deg)}}
+.dark{background:#1c1b20;color:#f1f0f3}
+.dark .mute,.dark dt{color:#b4b1ba}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(22px,2.6vw,32px);font-weight:500;line-height:1.3;margin:0 0 .3em}
+.big a{text-decoration:none;border-bottom:1.5px solid #f1f0f3;overflow-wrap:anywhere}
+.big a:focus-visible{outline:2px solid #a996d8;outline-offset:3px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;margin:0;font-size:16px}
+dd{margin:0}
+footer{font-size:14px;color:var(--mute)}
+footer p{max-width:none;margin:0 0 6px}
+</style></head><body>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="#top"><svg viewBox="0 0 100 163" aria-hidden="true"><path fill="var(--pk)" d="M0 0h100v40H0zM45.6 45H96.7L53.5 118H2.5zM0 123h100v40H0z"/></svg>Aneta Zichová <span>advokátka</span></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#zdravotnicke">Zdravotnické právo</a>
+      <a href="#pracovni">Pracovní právo</a>
+      <a href="#dusevni-zdravi">Psychiatrie</a>
+      <a href="#skoleni">Školení</a>
+      <a href="#o-mne">O mně</a>
+      <a href="#clanky">Články</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="kick">Aneta Zichová | advokátka</div>
+      <h1>Zdravotnické a pracovní právo</h1>
+      <p class="lead">Poradenství a zastupování pro poskytovatele zdravotních a sociálních služeb a zaměstnavatele.</p>
+      <p>Pomáhám nemocnicím, ambulantním a stomatologickým praxím i zaměstnavatelům z dalších oborů, s běžnými otázkami provozu i se složitějšími situacemi. Do hloubky se věnuji mimo jiné psychiatrii a péči o duševní zdraví. Vedle poradenství a zastupování před soudy a úřady také školím.</p>
+      <div class="cta">
+        <a class="btn solid" href="#kontakt">Kontaktovat</a>
+        <a class="btn" href="#zdravotnicke">S čím pomáhám</a>
+      </div>
+    </div>
+    <div class="art"><img src="/obrazky/aneta.webp" alt="JUDr. Mgr. Aneta Zichová" width="800" height="1200"></div>
+  </div>
+</section>
+
+<section class="band soft" style="padding-block:36px">
+  <div class="wrap">
+    <ul class="creds" aria-label="Co ode mě můžete čekat">
+      <li><b>Zdravotnictví i pracovní právo z jedné ruky</b><span>Nemocnice i ordinace řeší obojí zároveň. Nemusíte hledat dva advokáty.</span></li>
+      <li><b>Hluboká znalost psychiatrie</b><span>Nedobrovolné hospitalizace a detenční řízení znám odborně i z praxe před soudem.</span></li>
+      <li><b>Znám provoz zevnitř</b><span>Zkušenost podnikové právničky a auditorky systémů řízení. Rozumím, jak organizace fungují.</span></li>
+      <li><b>Osobní přístup</b><span>Na vašich věcech pracuji osobně. Máte jednu kontaktní osobu, která zná vaši situaci.</span></li>
+    </ul>
+    {%- set cl = clenstvi.clenstvi -%}
+    {%- if cl.length %}
+    <p class="for" style="margin:18px 0 0;max-width:none">Členka {% for c in cl %}{{ c.nazev_2pad }}{% if not loop.last %}{% if loop.revindex == 2 %} a {% else %}, {% endif %}{% endif %}{% endfor %}.</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band" id="zdravotnicke">
+  <div class="wrap two">
+    <div>
+      <h2>Zdravotnické právo</h2>
+      <p class="for">Právní poradenství především poskytovatelům zdravotních služeb, od nemocnic po stomatologické a další ambulantní praxe, a také poskytovatelům sociálních služeb.</p>
+    </div>
+    <div>
+      <h3>Poskytování zdravotních služeb</h3>
+      <ul class="items">
+        <li>Průběžná právní podpora vedení a provozu, vnitřní předpisy a prevence rizik</li>
+        <li>Založení praxe, registrace a regulatorní požadavky včetně reklamy na zdravotní služby a léčiva</li>
+        <li>Práva pacientů a povinnosti poskytovatelů: informovaný souhlas, odmítnutí péče, stížnosti</li>
+        <li>Zdravotnická dokumentace a ochrana zdravotních údajů</li>
+        <li>Smlouvy ve zdravotnictví</li>
+        <li>Ošetřování zahraničních pacientů</li>
+        <li>Sociální služby: zdravotní péče v pobytových zařízeních, opatření omezující pohyb, práva klientů</li>
+        <li>Kontroly a správní řízení, odpovědnost poskytovatele a zdravotníků, spory s pacienty</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="pracovni">
+  <div class="wrap two">
+    <div>
+      <h2>Pracovní právo</h2>
+      <p class="for">Právní poradenství a zastupování především zaměstnavatelům, včetně specifik pracovněprávních vztahů ve zdravotnictví. V jednotlivých případech zastupuji i zaměstnance.</p>
+    </div>
+    <div>
+      <ul class="items">
+        <li>Pracovní smlouvy a vnitřní předpisy, nastavení spolupráce s OSVČ (švarcsystém)</li>
+        <li>Smlouvy o výkonu funkce a souběh funkcí</li>
+        <li>Vznik, změny a skončení pracovního poměru, organizační změny</li>
+        <li>Pracovní doba, směny, přesčasy, pracovní pohotovost a odpočinek</li>
+        <li>Odměňování včetně rovného a transparentního, dovolená a překážky v práci</li>
+        <li>Ochrana osobních údajů zaměstnanců</li>
+        <li>BOZP, odpovědnost a kontroly inspekce práce</li>
+        <li>Konflikty na pracovišti a pracovněprávní spory</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="dusevni-zdravi">
+  <div class="wrap psy">
+    <div>
+      <div class="over">Zdravotnické právo · hlubší zaměření</div>
+      <h2>Psychiatrie a péče o duševní zdraví</h2>
+      <p class="lead">Pomáhám psychiatrickým nemocnicím a ambulancím, klinickým psychologům i psychoterapeutům.</p>
+      <p>Nejhlouběji se věnuji nedobrovolným hospitalizacím. Zastupuji poskytovatele v detenčních řízeních a pomáhám nastavit postupy tak, aby obstály před soudem i při kontrole. Tématu jsem věnovala svou závěrečnou práci v rámci studia LL.M.</p>
+    </div>
+    <ul class="items" style="columns:1">
+      <li>Postupy při převzetí a držení pacienta bez souhlasu</li>
+      <li>Zastupování poskytovatelů v detenčních řízeních</li>
+      <li>Omezovací prostředky ve zdravotnictví</li>
+      <li>Práva a povinnosti poskytovatelů psychiatrické péče a jejich interní postupy</li>
+      <li>Psychoterapeutická a psychologická praxe: oprávnění, smlouvy s klienty, dokumentace</li>
+      <li>Mlčenlivost a ochrana citlivých údajů v péči o duševní zdraví</li>
+      <li>Právní otázky péče o pacienty s duševním onemocněním</li>
+    </ul>
+  </div>
+</section>
+
+{%- if klienti.klienti.length %}
+<section class="band" id="reference" style="padding-block:clamp(32px,4vw,56px);border-top:1px solid var(--con)">
+  <div class="wrap">
+    <h2 style="font-size:clamp(22px,2.4vw,28px)">Vybraní klienti</h2>
+    <div class="logos">
+      {%- for k in klienti.klienti %}
+      <img{% if k.barevne %} class="color"{% endif %} src="{{ k.logo }}" alt="{{ k.nazev }}" style="height:{{ k.vyska or 64 }}px">
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band soft" id="skoleni">
+  <div class="wrap">
+    <h2>Školení a semináře</h2>
+    <p class="lead">Připravím školení na míru pro zdravotnický personál, vedení i HR. Vycházím z vašich postupů a otázek, které u vás skutečně řešíte.</p>
+    <p>Veřejné semináře přednáším pro <a href="https://forum-media.cz/">Nakladatelství Fórum</a>. Aktuální termíny najdete <a href="https://forum-media.cz/autori/judr-mgr-aneta-zichova/">na mém autorském profilu</a>. Školím také pro <a href="https://qualityaustria.cz/">Quality Austria</a>.</p>
+    <ul class="topics" aria-label="Příklady témat">
+      <li>Nedobrovolné hospitalizace</li><li>Omezovací prostředky</li><li>Informovaný souhlas</li><li>Odpovědnost zdravotníků</li><li>Ošetřování zahraničních pacientů</li><li>Pracovní doba ve zdravotnictví</li><li>Rovné a transparentní odměňování</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="o-mne">
+  <div class="wrap about">
+    <img class="me" src="/obrazky/aneta-o-mne.jpg" alt="Aneta Zichová" width="800" height="1000" loading="lazy">
+    <div>
+      <h2>O mně</h2>
+      <p class="lead">Ke zdravotnictví a pracovnímu právu jsem se nedostala náhodou.</p>
+      <p>V rodině mám lékaře i personalistku. Prostředí zdravotnictví a pracovních vztahů je mi proto blízké i osobně. Ve své advokátní praxi na to navazuji odbornými znalostmi a praktickými zkušenostmi.</p>
+      <p>Pracovní právo mě provází od začátku. Rigorózní práci, za kterou jsem získala titul JUDr., jsem psala o bezpečnosti a ochraně zdraví při práci v atypických formách zaměstnávání. Prošla jsem prací podnikové právničky, mezinárodní advokátní kanceláří i menší advokátní praxí.</p>
+      <p>Zdravotnictví pak bylo přirozeným dalším krokem. Abych mu rozuměla stejně do hloubky, začala jsem studovat LL.M. ze zdravotnického práva. Závěrečnou práci jsem napsala o nedobrovolných hospitalizacích, tématu, kterému se dnes věnuji i v detenčních řízeních na straně poskytovatelů.</p>
+      <p>Dnes jsem samostatná advokátka. Na věcech klientů pracuji osobně a hledám řešení, která obstojí v reálném provozu nemocnice i firmy. Vedle advokacie působím jako externí auditorka systémů řízení podle norem ISO, takže povinnosti organizací vidím i očima auditora.</p>
+      {%- if cl.length %}
+      <p class="for"><b style="color:var(--ink);font-weight:600">Členství:</b> {% for c in cl %}{{ c.nazev }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="clanky">
+  <div class="wrap">
+    <h2>Články</h2>
+    <div class="arts">
+      {%- for c in collections.clanky %}
+      <article><div class="tag">{{ c.data.kategorie }} · {{ c.date | datum }}</div><h3><a href="{{ c.url }}" style="text-decoration:none;color:inherit">{{ c.data.title }}</a></h3><p>{{ c.data.perex }}</p><p><a href="{{ c.url }}" style="color:var(--pk);font-weight:600;text-decoration:none">Číst článek →</a></p></article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- if spoluprace.spolupracovnici.length %}
+<section class="band" id="spoluprace" style="padding-block:clamp(32px,4vw,56px)">
+  <div class="wrap">
+    <h2 style="font-size:clamp(22px,2.4vw,28px)">Spolupracuji s</h2>
+    {%- if spoluprace.uvod %}
+    <p>{{ spoluprace.uvod }}</p>
+    {%- endif %}
+    <div class="team">
+      {%- for s in spoluprace.spolupracovnici %}
+      <div><b>{% if s.web %}<a href="{{ s.web }}">{{ s.jmeno }}</a>{% else %}{{ s.jmeno }}{% endif %}</b><span>{{ s.text }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band soft" id="odmena" style="padding-block:clamp(32px,4vw,56px)">
+  <div class="wrap two">
+    <div><h2 style="font-size:clamp(26px,3vw,36px)">Odměna</h2></div>
+    <div>
+      <p class="lead" style="margin-bottom:.4em">Běžná hodinová sazba je <b style="font-weight:600">3 000 Kč</b>. Konkrétní odměna se odvíjí od povahy a rozsahu věci a spolupráce.</p>
+      <p class="for">Nejsem plátcem DPH.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="kontakt">
+  <div class="wrap ct">
+    <div>
+      <h2>Kontakt</h2>
+      <p class="mute">Napište nebo zavolejte. Ozvu se zpravidla do dvou pracovních dnů.</p>
+      <p class="big"><a href="mailto:aneta@akzichova.com">aneta@akzichova.com</a></p>
+      <p class="big"><a href="tel:+420722934275">+420 722 934 275</a></p>
+    </div>
+    <dl>
+      <dt>Advokátka</dt><dd>JUDr. Mgr. Aneta Zichová</dd>
+      <dt>Sídlo</dt><dd>Uruguayská 416/11, 120 00 Praha 2</dd>
+      <dt>Ev. č. ČAK</dt><dd>21632</dd>
+      <dt>IČO</dt><dd>88281035</dd>
+      <dt>Jazyky</dt><dd>čeština, angličtina, němčina</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <p>JUDr. Mgr. Aneta Zichová, advokátka zapsaná v seznamu advokátů vedeném Českou advokátní komorou pod ev. č. 21632. Dohled nad výkonem advokacie vykonává Česká advokátní komora, Národní 16, 110 00 Praha 1.</p>
+    <p>Mimosoudní řešení spotřebitelských sporů: Česká advokátní komora, www.cak.cz.</p>
+    <p>Informace na tomto webu nejsou právní radou. · <a href="/info/zasady-osobni-udaje.html">Zásady zpracování osobních údajů</a></p>
+  </div>
+</footer>
+
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "web-aneta-zichova",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "markdown-it-footnote": "^4.2.0"
+  },
+  "private": true,
+  "type": "module"
+}

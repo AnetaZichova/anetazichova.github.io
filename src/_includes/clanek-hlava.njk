@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} | Aneta Zichová</title>
+<meta name="description" content="{{ popis or perex }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonty/fonty.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151417);--ink:light-dark(#18171b,#ecebee);--mute:light-dark(#5d5b62,#a8a6ad);--con:light-dark(#e2e0e5,#2c2a30);--soft:light-dark(#f5f4f6,#1d1c20);--pk:light-dark(#5f4b8b,#a996d8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--pk)}
+header{border-bottom:1px solid var(--con);padding:14px max(5vw,16px)}
+.hd{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:600;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}.logo svg{width:17px;height:28px}.logo span{font-weight:400;color:var(--mute)}
+.back{font-size:15px;text-decoration:none}
+main{max-width:720px;margin:0 auto;padding:clamp(32px,5vw,72px) max(5vw,16px) 64px}
+.tag{font-size:15px;color:var(--pk);font-weight:600;margin-bottom:12px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.015em;margin:0 0 16px}
+.by{color:var(--mute);font-size:15px;margin-bottom:28px}
+.stav{color:var(--mute);font-size:15px;font-style:italic}
+h2{font-size:clamp(23px,2.6vw,28px);font-weight:500;line-height:1.2;margin:2.2em 0 .6em}
+h3{font-size:19px;font-weight:600;margin:1.6em 0 .4em}
+li{margin-bottom:.45em}
+.tw{overflow-x:auto;margin:1.4em 0}
+table{border-collapse:collapse;font-size:15px;line-height:1.45;min-width:640px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--con)}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+blockquote{margin:2em 0;padding:22px 24px;background:var(--soft);border:0}
+blockquote p{margin:0}
+sup{line-height:0}sup a{text-decoration:none;font-weight:600;padding:0 1px}
+.fn{font-size:15px;line-height:1.5;color:var(--mute);margin-top:2.5em;border-top:1px solid var(--con);padding-top:1em}
+.fn ol{padding-left:1.4em;margin:0}.fn li{margin-bottom:.3em}.fn li p{margin:0;display:inline}.fn a{text-decoration:none}
+.pozn{border-top:1px solid var(--con);margin-top:2.5em;padding-top:1.2em;color:var(--mute);font-size:15px;font-style:italic}
+footer{border-top:1px solid var(--con);padding:28px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+</style></head><body>
+<header><div class="hd"><a class="logo" href="/"><svg viewBox="0 0 100 163" aria-hidden="true"><path fill="var(--pk)" d="M0 0h100v40H0zM45.6 45H96.7L53.5 118H2.5zM0 123h100v40H0z"/></svg>Aneta Zichová <span>advokátka</span></a><a class="back" href="/#clanky">← Všechny články</a></div></header>

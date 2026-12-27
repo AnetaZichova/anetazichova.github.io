@@ -1,0 +1,20 @@
+{
+  "uvod": "Na kolegy se můžete obrátit napřímo, nebo vás ráda propojím.",
+  "spolupracovnici": [
+    {
+      "jmeno": "Mgr. Lenka Mück, advokátka",
+      "web": "https://muckak.cz/",
+      "text": "V otázkách týkajících se realit, nemovitostí a dědictví spolupracuji s Mgr. Lenkou Mück, advokátkou."
+    },
+    {
+      "jmeno": "P&T Europe Services s.r.o.",
+      "web": "https://pteurope.cz/",
+      "text": "V otázkách mzdové agendy, personalistiky a účetnictví spolupracuji se společností P&T Europe Services s.r.o."
+    },
+    {
+      "jmeno": "MGA | Marketa Growth Advisory",
+      "web": "https://marketakarman.cz/",
+      "text": "V otázkách B2B marketingu a obchodní strategie spolupracuji s Markétou Karman."
+    }
+  ]
+}
