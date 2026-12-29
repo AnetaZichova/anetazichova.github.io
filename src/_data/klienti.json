@@ -13,6 +13,12 @@
       "barevne": false
     },
     {
+      "nazev": "AT Dent",
+      "logo": "/obrazky/at-dent.png",
+      "vyska": 30,
+      "barevne": true
+    },
+    {
       "nazev": "Broom Service",
       "logo": "/obrazky/loga/broom-service.png",
       "vyska": 64,
