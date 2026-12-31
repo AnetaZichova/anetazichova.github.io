@@ -1,0 +1,230 @@
+---
+permalink: /en/index.html
+---
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aneta Zichová | Attorney-at-Law – Healthcare and Employment Law, Prague</title>
+<meta name="description" content="JUDr. Mgr. Aneta Zichová, Czech attorney-at-law for healthcare and employment law. Legal advice for healthcare providers and employers, psychiatry and involuntary hospitalisation. Prague. Services in English, German and Czech.">
+<link rel="alternate" hreflang="cs" href="https://akzichova.com/">
+<link rel="alternate" hreflang="en" href="https://akzichova.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://akzichova.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonty/fonty.css">
+<style>
+{% include "hlavni-styl.css" %}</style></head><body>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="#top"><svg viewBox="0 0 100 163" aria-hidden="true"><path fill="var(--pk)" d="M0 0h100v40H0zM45.6 45H96.7L53.5 118H2.5zM0 123h100v40H0z"/></svg>Aneta Zichová <span>attorney-at-law</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#healthcare">Healthcare law</a>
+      <a href="#employment">Employment law</a>
+      <a href="#mental-health">Psychiatry</a>
+      <a href="#training">Training</a>
+      <a href="#about">About me</a>
+      <a href="#articles">Articles</a>
+      <a href="#fees">Fees</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="lang" href="/" lang="cs" hreflang="cs" aria-label="Česká verze">CZ</a>
+  </div>
+</header>
+
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="kick">Aneta Zichová | attorney-at-law</div>
+      <h1>Healthcare and employment law</h1>
+      <p class="lead">Legal advice and representation in the Czech Republic for healthcare and social service providers and for employers.</p>
+      <p>I help hospitals, outpatient and dental practices, and employers in other sectors, both with everyday operational questions and with more complex situations. Psychiatry and mental health care are among the areas I work on in depth. Alongside advising clients and representing them before courts and authorities, I also provide training. I offer legal services in English, German and Czech.</p>
+      <div class="cta">
+        <a class="btn solid" href="#contact">Get in touch</a>
+        <a class="btn" href="#healthcare">How I can help</a>
+      </div>
+    </div>
+    <div class="art"><img src="/obrazky/aneta.webp" alt="JUDr. Mgr. Aneta Zichová" width="800" height="1200"></div>
+  </div>
+</section>
+
+<section class="band soft" style="padding-block:36px">
+  <div class="wrap">
+    <ul class="creds" aria-label="What you can expect from me">
+      <li><b>Healthcare and employment law in one place</b><span>Hospitals and practices deal with both at once. You do not need two lawyers.</span></li>
+      <li><b>In-depth knowledge of psychiatry</b><span>I know involuntary hospitalisation and the related court proceedings both in theory and from practice in court.</span></li>
+      <li><b>An insider’s view of operations</b><span>I have worked as an in-house lawyer and as a management systems auditor. I understand how organisations work.</span></li>
+      <li><b>Personal approach</b><span>I work on your matters personally. You have one contact person who knows your situation.</span></li>
+    </ul>
+    {%- set cl = clenstvi.clenstvi -%}
+    {%- if cl.length %}
+    <p class="for" style="margin:18px 0 0;max-width:none">Member of the {% for c in cl %}{{ c.nazev_en or c.nazev }}{% if not loop.last %}{% if loop.revindex == 2 %} and the {% else %}, the {% endif %}{% endif %}{% endfor %}.</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band" id="healthcare">
+  <div class="wrap two">
+    <div>
+      <h2>Healthcare law</h2>
+      <p class="for">Legal advice mainly for healthcare providers, from hospitals to dental and other outpatient practices, as well as for social service providers.</p>
+    </div>
+    <div>
+      <h3>Provision of healthcare services</h3>
+      <ul class="items">
+        <li>Ongoing legal support for management and operations, internal policies and risk prevention</li>
+        <li>Setting up a practice, registration and regulatory requirements, including advertising of healthcare services and medicinal products</li>
+        <li>Patients’ rights and providers’ duties: informed consent, refusal of care, complaints</li>
+        <li>Medical records and protection of health data</li>
+        <li>Contracts in healthcare</li>
+        <li>Treatment of foreign patients</li>
+        <li>Social services: healthcare in residential facilities, measures restricting freedom of movement, clients’ rights</li>
+        <li>Inspections and administrative proceedings, liability of providers and healthcare professionals, disputes with patients</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="employment">
+  <div class="wrap two">
+    <div>
+      <h2>Employment law</h2>
+      <p class="for">Legal advice and representation mainly for employers, including the specifics of employment in healthcare. In individual cases, I also represent employees.</p>
+    </div>
+    <div>
+      <ul class="items">
+        <li>Employment contracts and internal policies, working with self-employed contractors (including the risk of bogus self-employment)</li>
+        <li>Executive service agreements and concurrent employment of company directors</li>
+        <li>Starting, changing and terminating employment, organisational changes</li>
+        <li>Working time, shifts, overtime, on-call duty and rest periods</li>
+        <li>Remuneration, including equal pay and pay transparency, annual leave and other absences from work</li>
+        <li>Protection of employees’ personal data</li>
+        <li>Occupational health and safety, liability and labour inspections</li>
+        <li>Workplace conflicts and employment disputes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="mental-health">
+  <div class="wrap psy">
+    <div>
+      <div class="over">Healthcare law · in-depth focus</div>
+      <h2>Psychiatry and mental health care</h2>
+      <p class="lead">I help psychiatric hospitals and outpatient clinics, clinical psychologists and psychotherapists.</p>
+    </div>
+    <ul class="items" style="columns:1">
+      <li>Procedures for admitting and holding a patient without consent</li>
+      <li>Representing providers in court proceedings on involuntary hospitalisation</li>
+      <li>Use of restraint in healthcare</li>
+      <li>Rights and duties of psychiatric care providers and their internal procedures</li>
+      <li>Psychotherapy and psychology practices: licensing, client contracts, records</li>
+      <li>Confidentiality and protection of sensitive data in mental health care</li>
+      <li>Legal issues in the care of patients with mental illness</li>
+    </ul>
+  </div>
+</section>
+
+{%- if klienti.klienti.length %}
+<section class="band" id="clients" style="padding-block:clamp(32px,4vw,56px);border-top:1px solid var(--con)">
+  <div class="wrap">
+    <h2 style="font-size:clamp(22px,2.4vw,28px)">Selected clients</h2>
+    <div class="logos">
+      {%- for k in klienti.klienti %}
+      <img{% if k.barevne %} class="color"{% endif %} src="{{ k.logo }}" alt="{{ k.nazev }}" style="height:{{ k.vyska or 64 }}px">
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band soft" id="training">
+  <div class="wrap">
+    <h2>Training and seminars</h2>
+    <p class="lead">I prepare tailored training for healthcare staff, management and HR, based on your own procedures and the questions you actually deal with.</p>
+    <p>I give public seminars, held in Czech, for the publisher <a href="https://forum-media.cz/">Nakladatelství Fórum</a>. Current dates are listed <a href="https://forum-media.cz/autori/judr-mgr-aneta-zichova/">on my author profile (in Czech)</a>. I also deliver training for <a href="https://qualityaustria.cz/">Quality Austria</a>.</p>
+    <ul class="topics" aria-label="Examples of topics">
+      <li>Involuntary hospitalisation</li><li>Use of restraint</li><li>Informed consent</li><li>Liability of healthcare professionals</li><li>Treatment of foreign patients</li><li>Working time in healthcare</li><li>Equal pay and pay transparency</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <img class="me" src="/obrazky/aneta-o-mne.jpg" alt="Aneta Zichová" width="800" height="1000" loading="lazy">
+    <div>
+      <h2>About me</h2>
+      <p class="lead">I did not come to healthcare and employment law by chance.</p>
+      <p>There are both doctors and an HR professional in my family, so healthcare and the world of work are close to me personally as well. In my legal practice, I build on this with professional knowledge and practical experience.</p>
+      <p>Employment law has been with me from the start. I wrote my thesis for the JUDr. degree (Doctor of Laws) on occupational health and safety in atypical forms of employment. I have worked as an in-house lawyer, in an international law firm and in a smaller legal practice.</p>
+      <p>Healthcare was the natural next step. To understand it in the same depth, I began LL.M. studies in healthcare law. I wrote my final thesis on involuntary hospitalisation, a topic I also work on today when representing providers in court proceedings.</p>
+      <p>Today I practise as an independent attorney-at-law. I work on my clients’ matters personally and look for solutions that hold up in the day-to-day reality of a hospital or a company. Alongside my legal practice, I work as an external auditor of ISO management systems, so I also see organisations’ obligations through an auditor’s eyes.</p>
+      {%- if cl.length %}
+      <p class="for"><b style="color:var(--ink);font-weight:600">Memberships:</b> {% for c in cl %}{{ c.nazev_en or c.nazev }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="articles" style="padding-block:clamp(32px,4vw,56px)">
+  <div class="wrap two">
+    <div><h2 style="font-size:clamp(26px,3vw,36px)">Articles</h2></div>
+    <div>
+      <p class="lead" style="margin-bottom:.4em">I write about healthcare law, employment law and mental health care. The articles are currently available in Czech only.</p>
+      <p><a href="/#clanky" hreflang="cs" style="color:var(--pk);font-weight:600;text-decoration:none">Read the articles in Czech →</a></p>
+    </div>
+  </div>
+</section>
+
+{%- if spoluprace.spolupracovnici.length %}
+<section class="band" id="partners" style="padding-block:clamp(32px,4vw,56px)">
+  <div class="wrap">
+    <h2 style="font-size:clamp(22px,2.4vw,28px)">People I work with</h2>
+    {%- if spoluprace.uvod_en %}
+    <p>{{ spoluprace.uvod_en }}</p>
+    {%- endif %}
+    <div class="team">
+      {%- for s in spoluprace.spolupracovnici %}
+      {%- set jm = s.jmeno_en or s.jmeno %}
+      <div><b>{% if s.web %}<a href="{{ s.web }}">{{ jm }}</a>{% else %}{{ jm }}{% endif %}</b><span>{{ s.text_en }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band soft" id="fees" style="padding-block:clamp(32px,4vw,56px)">
+  <div class="wrap two">
+    <div><h2 style="font-size:clamp(26px,3vw,36px)">Fees</h2></div>
+    <div>
+      <p class="lead" style="margin-bottom:.4em">We always agree the fee in advance, based on the nature and scope of the matter. It can be an hourly rate, a fixed fee for a specific task or a flat fee for long-term cooperation.</p>
+      <p class="for">I am not registered for VAT.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="contact">
+  <div class="wrap ct">
+    <div>
+      <h2>Contact</h2>
+      <p class="mute">Write or call. I usually reply within two working days.</p>
+      <p class="big"><a href="mailto:aneta@akzichova.com">aneta@akzichova.com</a></p>
+      <p class="big"><a href="tel:+420722934275">+420 722 934 275</a></p>
+    </div>
+    <dl>
+      <dt>Attorney-at-law</dt><dd>JUDr. Mgr. Aneta Zichová</dd>
+      <dt>Registered office</dt><dd>Uruguayská 416/11, 120 00 Prague 2, Czech Republic</dd>
+      <dt>Czech Bar Association reg. no.</dt><dd>21632</dd>
+      <dt>Company ID (IČO)</dt><dd>88281035</dd>
+      <dt>Languages</dt><dd>English, German, Czech</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <p>JUDr. Mgr. Aneta Zichová, attorney-at-law entered in the register of attorneys kept by the Czech Bar Association under reg. no. 21632. The practice of law is supervised by the Czech Bar Association, Národní 16, 110 00 Prague 1.</p>
+    <p>Out-of-court resolution of consumer disputes: Czech Bar Association, www.cak.cz.</p>
+    <p>The information on this website is not legal advice. · <a href="/en/privacy.html">Privacy Notice</a></p>
+  </div>
+</footer>
+
+</body></html>

@@ -4,17 +4,22 @@
     {
       "jmeno": "Mgr. Lenka Mück, advokátka",
       "web": "https://muckak.cz/",
-      "text": "V otázkách týkajících se realit, nemovitostí a dědictví spolupracuji s Mgr. Lenkou Mück, advokátkou."
+      "text": "V otázkách týkajících se realit, nemovitostí a dědictví spolupracuji s Mgr. Lenkou Mück, advokátkou.",
+      "text_en": "For real estate and inheritance matters, I work with Mgr. Lenka Mück, attorney-at-law.",
+      "jmeno_en": "Mgr. Lenka Mück, attorney-at-law"
     },
     {
       "jmeno": "P&T Europe Services s.r.o.",
       "web": "https://pteurope.cz/",
-      "text": "V otázkách mzdové agendy, personalistiky a účetnictví spolupracuji se společností P&T Europe Services s.r.o."
+      "text": "V otázkách mzdové agendy, personalistiky a účetnictví spolupracuji se společností P&T Europe Services s.r.o.",
+      "text_en": "For payroll, HR administration and accounting, I work with P&T Europe Services s.r.o."
     },
     {
       "jmeno": "MGA | Marketa Growth Advisory",
       "web": "https://marketakarman.cz/",
-      "text": "V otázkách B2B marketingu a obchodní strategie spolupracuji s Markétou Karman."
+      "text": "V otázkách B2B marketingu a obchodní strategie spolupracuji s Markétou Karman.",
+      "text_en": "For B2B marketing and business strategy, I work with Markéta Karman."
     }
-  ]
+  ],
+  "uvod_en": "You are welcome to contact them directly, or I will be happy to put you in touch."
 }

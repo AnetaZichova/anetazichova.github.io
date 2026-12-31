@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{{ lang or 'cs' }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }} | Aneta Zichová</title>
 <meta name="description" content="{{ popis or perex }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -33,4 +33,4 @@ sup{line-height:0}sup a{text-decoration:none;font-weight:600;padding:0 1px}
 .pozn{border-top:1px solid var(--con);margin-top:2.5em;padding-top:1.2em;color:var(--mute);font-size:15px;font-style:italic}
 footer{border-top:1px solid var(--con);padding:28px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
 </style></head><body>
-<header><div class="hd"><a class="logo" href="/"><svg viewBox="0 0 100 163" aria-hidden="true"><path fill="var(--pk)" d="M0 0h100v40H0zM45.6 45H96.7L53.5 118H2.5zM0 123h100v40H0z"/></svg>Aneta Zichová <span>advokátka</span></a><a class="back" href="/#clanky">← Všechny články</a></div></header>
+<header><div class="hd"><a class="logo" href="{% if lang == 'en' %}/en/{% else %}/{% endif %}"><svg viewBox="0 0 100 163" aria-hidden="true"><path fill="var(--pk)" d="M0 0h100v40H0zM45.6 45H96.7L53.5 118H2.5zM0 123h100v40H0z"/></svg>Aneta Zichová <span>{% if lang == 'en' %}attorney-at-law{% else %}advokátka{% endif %}</span></a>{% if lang == 'en' %}<a class="back" href="/en/">← Back to homepage</a>{% else %}<a class="back" href="/#clanky">← Všechny články</a>{% endif %}</div></header>
