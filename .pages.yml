@@ -74,6 +74,9 @@ content:
       - name: uvod
         label: Úvodní věta
         type: string
+      - name: uvod_en
+        label: Úvodní věta anglicky
+        type: string
       - name: spolupracovnici
         label: Spolupracovníci
         type: object
@@ -82,11 +85,17 @@ content:
           - name: jmeno
             label: Jméno nebo firma
             type: string
+          - name: jmeno_en
+            label: Jméno anglicky (jen pokud se liší)
+            type: string
           - name: web
             label: Webová adresa
             type: string
           - name: text
             label: Text
+            type: text
+          - name: text_en
+            label: Text anglicky
             type: text
 
   - name: clenstvi
@@ -104,6 +113,9 @@ content:
             type: string
           - name: nazev_2pad
             label: Název ve 2. pádě (např. Jihočeské hospodářské komory)
+            type: string
+          - name: nazev_en
+            label: Název anglicky
             type: string
 
   - name: zasady
@@ -129,3 +141,31 @@ content:
       - name: body
         label: Text
         type: rich-text
+
+  - name: zasady_en
+    label: Zásady anglicky (Privacy Notice)
+    type: file
+    path: src/en/privacy.md
+    fields:
+      - name: title
+        label: Nadpis
+        type: string
+      - name: ucinnost
+        label: Účinné od
+        type: string
+      - name: popis
+        label: Popis pro vyhledávače
+        type: text
+      - name: lang
+        type: string
+        hidden: true
+      - name: layout
+        type: string
+        hidden: true
+      - name: permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Text
+        type: rich-text
+        
