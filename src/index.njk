@@ -168,10 +168,13 @@ permalink: /index.html
   <div class="wrap">
     <h2>Články</h2>
     <div class="arts">
-      {%- for c in collections.clanky %}
+      {%- for c in collections.clanky %}{% if loop.index <= 3 %}
       <article><div class="tag">{{ c.data.kategorie }} · {{ c.date | datum }}</div><h3><a href="{{ c.url }}" style="text-decoration:none;color:inherit">{{ c.data.title }}</a></h3><p>{{ c.data.perex }}</p><p><a href="{{ c.url }}" style="color:var(--pk);font-weight:600;text-decoration:none">Číst článek →</a></p></article>
-      {%- endfor %}
+      {%- endif %}{% endfor %}
     </div>
+    {%- if collections.clanky.length > 3 %}
+    <p style="margin:12px 0 0"><a class="btn" href="/clanky/">Všechny články</a></p>
+    {%- endif %}
   </div>
 </section>
 

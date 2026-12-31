@@ -1,0 +1,13 @@
+---
+title: "Články"
+popis: "Články advokátky JUDr. Mgr. Anety Zichové o zdravotnickém právu, pracovním právu a péči o duševní zdraví."
+layout: stranka.njk
+permalink: /clanky/index.html
+---
+{%- for c in collections.clanky %}
+<article style="border-top:1px solid var(--con);padding:22px 0 14px">
+<div class="tag" style="margin-bottom:6px">{{ c.data.kategorie }} · {{ c.date | datum }}</div>
+<h2 style="font-size:22px;line-height:1.25;margin:0 0 8px"><a href="{{ c.url }}" style="color:inherit;text-decoration:none">{{ c.data.title }}</a></h2>
+<p style="margin:0 0 8px;color:var(--mute);font-size:16px">{{ c.data.perex }}</p>
+</article>
+{%- endfor %}
